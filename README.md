@@ -342,7 +342,7 @@ I work on assorted projects in the JavaScript/TypeScript ecosystem that make it 
 		</tr>
 		<tr>
 			<th span="row"><a href="https://github.com/JoshuaKGoldberg/wifi-share-link">wifi-share-link</a></th>
-			<td>Generates shareable WIFI:// link strings for wifi credentials. 📶</td>
+			<td>Generates shareable WIFI: link strings for wifi credentials. 📶</td>
 			<td>Creator & maintainer</td>
 			<td><img alt="Stars: wifi-share-link" src="https://img.shields.io/github/stars/JoshuaKGoldberg/wifi-share-link" /></td>
 		</tr>
@@ -540,7 +540,7 @@ I work on assorted projects in the JavaScript/TypeScript ecosystem that make it 
 		</tr>
 		<tr>
 			<th span="row"><a href="https://github.com/JoshuaKGoldberg/lint-rule-review-skill">lint-rule-review-skill</a></th>
-			<td>Claude Code skill that thoroughly reviews custom ESLint rules. 🕵️</td>
+			<td>Claude Code skill that thoroughly reviews custom lint rules. 🕵️</td>
 			<td>Creator & maintainer</td>
 			<td><img alt="Stars: lint-rule-review-skill" src="https://img.shields.io/github/stars/JoshuaKGoldberg/lint-rule-review-skill" /></td>
 		</tr>
@@ -623,6 +623,12 @@ I work on assorted projects in the JavaScript/TypeScript ecosystem that make it 
 			<td><img alt="Stars: slidev2pptx" src="https://img.shields.io/github/stars/JoshuaKGoldberg/slidev2pptx" /></td>
 		</tr>
 		<tr>
+			<th span="row"><a href="https://github.com/JoshuaKGoldberg/slop-issue-unlink-action">slop-issue-unlink-action</a></th>
+			<td>Unlinks issues from closed, unmerged slop pull requests. ⛓️‍💥</td>
+			<td>Creator & maintainer</td>
+			<td><img alt="Stars: slop-issue-unlink-action" src="https://img.shields.io/github/stars/JoshuaKGoldberg/slop-issue-unlink-action" /></td>
+		</tr>
+		<tr>
 			<th span="row"><a href="https://github.com/JoshuaKGoldberg/sinon-timers-repeatable">sinon-timers-repeatable</a></th>
 			<td>A version of Sinon's `useFakeTimers` that you can call multiple times in a test. ⏱️</td>
 			<td>Creator & maintainer</td>
@@ -639,12 +645,6 @@ I work on assorted projects in the JavaScript/TypeScript ecosystem that make it 
 			<td>GitHub Action that changes a pull request to draft, once. 🙆</td>
 			<td>Creator & maintainer</td>
 			<td><img alt="Stars: draft-pull-request-once-action" src="https://img.shields.io/github/stars/JoshuaKGoldberg/draft-pull-request-once-action" /></td>
-		</tr>
-		<tr>
-			<th span="row"><a href="https://github.com/JoshuaKGoldberg/slop-issue-unlink-action">slop-issue-unlink-action</a></th>
-			<td>Unlinks issues from closed, unmerged slop pull requests. ⛓️‍💥</td>
-			<td>Creator & maintainer</td>
-			<td><img alt="Stars: slop-issue-unlink-action" src="https://img.shields.io/github/stars/JoshuaKGoldberg/slop-issue-unlink-action" /></td>
 		</tr>
 	</tbody>
 </table>

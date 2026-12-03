@@ -12,7 +12,7 @@ export const projectCategories: Record<string, ProjectCategory> = {
 				owner: "eslint",
 				repo: "eslint",
 				role: "Committer (Retired)",
-				stars: 27628,
+				stars: 27668,
 			},
 			{
 				description:
@@ -21,7 +21,7 @@ export const projectCategories: Record<string, ProjectCategory> = {
 				owner: "mochajs",
 				repo: "mocha",
 				role: "Maintainer",
-				stars: 22910,
+				stars: 22908,
 			},
 			{
 				description:
@@ -33,7 +33,7 @@ export const projectCategories: Record<string, ProjectCategory> = {
 				owner: "typescript-eslint",
 				repo: "typescript-eslint",
 				role: "Maintainer",
-				stars: 16471,
+				stars: 16482,
 			},
 			{
 				description:
@@ -48,7 +48,7 @@ export const projectCategories: Record<string, ProjectCategory> = {
 				image: "https://www.joshuakgoldberg.com/img/create-typescript-app.png",
 				owner: "JoshuaKGoldberg",
 				repo: "create-typescript-app",
-				stars: 1389,
+				stars: 1388,
 			},
 			{
 				description:
@@ -60,7 +60,7 @@ export const projectCategories: Record<string, ProjectCategory> = {
 				owner: "flint-fyi",
 				repo: "flint",
 				role: "Creator & Project Lead",
-				stars: 316,
+				stars: 317,
 			},
 			{
 				description: "Delightful templates for web repositories. 💝",
@@ -70,7 +70,7 @@ export const projectCategories: Record<string, ProjectCategory> = {
 				},
 				owner: "bingo-js",
 				repo: "bingo",
-				stars: 168,
+				stars: 167,
 			},
 		],
 	},
@@ -83,7 +83,7 @@ export const projectCategories: Record<string, ProjectCategory> = {
 				owner: "omnidan",
 				repo: "node-emoji",
 				role: "Junior maintainer",
-				stars: 1343,
+				stars: 1344,
 			},
 			{
 				description: "Blasts emoji like fireworks all up in your HTML page. 🎆",
@@ -106,7 +106,7 @@ export const projectCategories: Record<string, ProjectCategory> = {
 					"Static export of platform-specific metadata for unicode emojis. 🗝️",
 				owner: "JoshuaKGoldberg",
 				repo: "emoji-platform-data",
-				stars: 11,
+				stars: 1,
 			},
 		],
 	},
@@ -130,7 +130,7 @@ export const projectCategories: Record<string, ProjectCategory> = {
 				image: "https://www.joshuakgoldberg.com/images/fullscreenpokemon.png",
 				owner: "FullScreenShenanigans",
 				repo: "FullScreenPokemon",
-				stars: 230,
+				stars: 232,
 			},
 			{
 				description:
@@ -186,7 +186,7 @@ export const projectCategories: Record<string, ProjectCategory> = {
 				owner: "dmnd",
 				repo: "dedent",
 				role: "Adoptive maintainer",
-				stars: 1193,
+				stars: 1194,
 			},
 			{
 				description:
@@ -194,14 +194,14 @@ export const projectCategories: Record<string, ProjectCategory> = {
 				owner: "michaelfaith",
 				repo: "eslint-plugin-package-json",
 				role: "Secondary maintainer",
-				stars: 265,
+				stars: 264,
 			},
 			{
 				description:
 					"Utility functions for working with TypeScript's API. Successor to the wonderful tsutils. 🛠️️",
 				owner: "typescript-eslint",
 				repo: "ts-api-utils",
-				stars: 123,
+				stars: 124,
 			},
 			{
 				description:
@@ -216,7 +216,7 @@ export const projectCategories: Record<string, ProjectCategory> = {
 				owner: "michaelfaith",
 				repo: "package-json-validator",
 				role: "Secondary maintainer",
-				stars: 113,
+				stars: 112,
 			},
 			{
 				description:
@@ -230,14 +230,14 @@ export const projectCategories: Record<string, ProjectCategory> = {
 					"ESLint plugin to granularly enforce TypeScript's erasableSyntaxOnly flag. ❎",
 				owner: "JoshuaKGoldberg",
 				repo: "eslint-plugin-erasable-syntax-only",
-				stars: 54,
+				stars: 53,
 			},
 			{
 				description:
 					"Formats code with whatever formatter a project is already using. 🧼",
 				owner: "JoshuaKGoldberg",
 				repo: "formatly",
-				stars: 48,
+				stars: 49,
 			},
 			{
 				description:
@@ -291,7 +291,7 @@ export const projectCategories: Record<string, ProjectCategory> = {
 			},
 			{
 				description:
-					"Generates shareable WIFI:// link strings for wifi credentials. 📶",
+					"Generates shareable WIFI: link strings for wifi credentials. 📶",
 				owner: "JoshuaKGoldberg",
 				repo: "wifi-share-link",
 				stars: 18,
@@ -301,7 +301,7 @@ export const projectCategories: Record<string, ProjectCategory> = {
 				owner: "michaelfaith",
 				repo: "eslint-fix-utils",
 				role: "Secondary maintainer",
-				stars: 18,
+				stars: 17,
 			},
 			{
 				description:
@@ -321,7 +321,7 @@ export const projectCategories: Record<string, ProjectCategory> = {
 				description: "Creates and caches values under keys. 🏭",
 				owner: "JoshuaKGoldberg",
 				repo: "cached-factory",
-				stars: 12,
+				stars: 13,
 			},
 			{
 				description: "Imports a local package or one installed from npx. 🚚",
@@ -518,7 +518,7 @@ export const projectCategories: Record<string, ProjectCategory> = {
 			},
 			{
 				description:
-					"Claude Code skill that thoroughly reviews custom ESLint rules. 🕵️",
+					"Claude Code skill that thoroughly reviews custom lint rules. 🕵️",
 				owner: "JoshuaKGoldberg",
 				repo: "lint-rule-review-skill",
 				stars: 3,
@@ -614,6 +614,13 @@ export const projectCategories: Record<string, ProjectCategory> = {
 			},
 			{
 				description:
+					"Unlinks issues from closed, unmerged slop pull requests. ⛓️‍💥",
+				owner: "JoshuaKGoldberg",
+				repo: "slop-issue-unlink-action",
+				stars: 2,
+			},
+			{
+				description:
 					"A version of Sinon's `useFakeTimers` that you can call multiple times in a test. ⏱️",
 				owner: "JoshuaKGoldberg",
 				repo: "sinon-timers-repeatable",
@@ -631,13 +638,6 @@ export const projectCategories: Record<string, ProjectCategory> = {
 					"GitHub Action that changes a pull request to draft, once. 🙆",
 				owner: "JoshuaKGoldberg",
 				repo: "draft-pull-request-once-action",
-				stars: 1,
-			},
-			{
-				description:
-					"Unlinks issues from closed, unmerged slop pull requests. ⛓️‍💥",
-				owner: "JoshuaKGoldberg",
-				repo: "slop-issue-unlink-action",
 				stars: 1,
 			},
 		],
