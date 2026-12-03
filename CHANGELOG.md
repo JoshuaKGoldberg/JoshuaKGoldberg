@@ -1,5 +1,11 @@
 # Changelog
 
+## [0.26.3](https://github.com/JoshuaKGoldberg/JoshuaKGoldberg/compare/0.26.2...0.26.3) (2026-12-03)
+
+### Bug Fixes
+
+- pnpm projects:generate ([1178257](https://github.com/JoshuaKGoldberg/JoshuaKGoldberg/commit/11782572da41d2e03a739f946ab6a3564cdcc464))
+
 ## [0.26.2](https://github.com/JoshuaKGoldberg/JoshuaKGoldberg/compare/0.26.1...0.26.2) (2026-11-24)
 
 ### Bug Fixes
