@@ -1,5 +1,11 @@
 # Changelog
 
+## [0.27.0](https://github.com/JoshuaKGoldberg/JoshuaKGoldberg/compare/0.26.3...0.27.0) (2026-12-19)
+
+### Features
+
+- add remark-add-twoslash and goldberg-snarks projects ([#657](https://github.com/JoshuaKGoldberg/JoshuaKGoldberg/issues/657)) ([c906329](https://github.com/JoshuaKGoldberg/JoshuaKGoldberg/commit/c9063299b9105e6d5f5bbd02e3022e2e6a946473))
+
 ## [0.26.3](https://github.com/JoshuaKGoldberg/JoshuaKGoldberg/compare/0.26.2...0.26.3) (2026-12-03)
 
 ### Bug Fixes
