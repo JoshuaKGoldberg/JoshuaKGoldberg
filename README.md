@@ -235,6 +235,12 @@ These projects I do because I think they're fascinating and/or fun, if not parti
 			<td>Creator & maintainer</td>
 			<td><img alt="Stars: Budgie" src="https://img.shields.io/github/stars/budgielang/Budgie" /></td>
 		</tr>
+		<tr>
+			<th span="row"><a href="https://github.com/JoshuaKGoldberg/goldberg-snarks">goldberg-snarks</a></th>
+			<td>A website about Goldberg snarks, a family of graphs. 🕸️</td>
+			<td>Creator & maintainer</td>
+			<td><img alt="Stars: goldberg-snarks" src="https://img.shields.io/github/stars/JoshuaKGoldberg/goldberg-snarks" /></td>
+		</tr>
 	</tbody>
 </table>
 
@@ -449,6 +455,12 @@ I work on assorted projects in the JavaScript/TypeScript ecosystem that make it 
 			<td><img alt="Stars: cspell-populate-words" src="https://img.shields.io/github/stars/JoshuaKGoldberg/cspell-populate-words" /></td>
 		</tr>
 		<tr>
+			<th span="row"><a href="https://github.com/JoshuaKGoldberg/remark-add-twoslash">remark-add-twoslash</a></th>
+			<td>Automatically adds twoslash meta to code blocks in Markdown. 🎸</td>
+			<td>Creator & maintainer</td>
+			<td><img alt="Stars: remark-add-twoslash" src="https://img.shields.io/github/stars/JoshuaKGoldberg/remark-add-twoslash" /></td>
+		</tr>
+		<tr>
 			<th span="row"><a href="https://github.com/JoshuaKGoldberg/github-sponsors-to-markdown">github-sponsors-to-markdown</a></th>
 			<td>Creates a Markdown table summarizing your GitHub sponsors. 💰</td>
 			<td>Creator & maintainer</td>
@@ -497,6 +509,12 @@ I work on assorted projects in the JavaScript/TypeScript ecosystem that make it 
 			<td><img alt="Stars: stoptalking" src="https://img.shields.io/github/stars/JoshuaKGoldberg/stoptalking" /></td>
 		</tr>
 		<tr>
+			<th span="row"><a href="https://github.com/JoshuaKGoldberg/lint-rule-review-skill">lint-rule-review-skill</a></th>
+			<td>Claude Code skill that thoroughly reviews custom lint rules. 🕵️</td>
+			<td>Creator & maintainer</td>
+			<td><img alt="Stars: lint-rule-review-skill" src="https://img.shields.io/github/stars/JoshuaKGoldberg/lint-rule-review-skill" /></td>
+		</tr>
+		<tr>
 			<th span="row"><a href="https://github.com/JoshuaKGoldberg/npm-username-to-packages">npm-username-to-packages</a></th>
 			<td>Fetches any packages associated with an npm username. 📨</td>
 			<td>Creator & maintainer</td>
@@ -537,12 +555,6 @@ I work on assorted projects in the JavaScript/TypeScript ecosystem that make it 
 			<td>Parses CLI args with node:util parseArgs and a Standard Schema, with friendly errors and generated help. 🎛️</td>
 			<td>Creator & maintainer</td>
 			<td><img alt="Stars: parse-standard-args" src="https://img.shields.io/github/stars/JoshuaKGoldberg/parse-standard-args" /></td>
-		</tr>
-		<tr>
-			<th span="row"><a href="https://github.com/JoshuaKGoldberg/lint-rule-review-skill">lint-rule-review-skill</a></th>
-			<td>Claude Code skill that thoroughly reviews custom lint rules. 🕵️</td>
-			<td>Creator & maintainer</td>
-			<td><img alt="Stars: lint-rule-review-skill" src="https://img.shields.io/github/stars/JoshuaKGoldberg/lint-rule-review-skill" /></td>
 		</tr>
 		<tr>
 			<th span="row"><a href="https://github.com/JoshuaKGoldberg/octokit-from-auth">octokit-from-auth</a></th>

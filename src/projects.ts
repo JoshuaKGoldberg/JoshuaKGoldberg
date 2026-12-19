@@ -12,7 +12,7 @@ export const projectCategories: Record<string, ProjectCategory> = {
 				owner: "eslint",
 				repo: "eslint",
 				role: "Committer (Retired)",
-				stars: 27668,
+				stars: 27710,
 			},
 			{
 				description:
@@ -21,7 +21,7 @@ export const projectCategories: Record<string, ProjectCategory> = {
 				owner: "mochajs",
 				repo: "mocha",
 				role: "Maintainer",
-				stars: 22908,
+				stars: 22906,
 			},
 			{
 				description:
@@ -33,14 +33,14 @@ export const projectCategories: Record<string, ProjectCategory> = {
 				owner: "typescript-eslint",
 				repo: "typescript-eslint",
 				role: "Maintainer",
-				stars: 16482,
+				stars: 16493,
 			},
 			{
 				description:
 					"Converts JavaScript to TypeScript and TypeScript to better TypeScript. 🧫",
 				owner: "JoshuaKGoldberg",
 				repo: "TypeStat",
-				stars: 2254,
+				stars: 2252,
 			},
 			{
 				description:
@@ -60,7 +60,7 @@ export const projectCategories: Record<string, ProjectCategory> = {
 				owner: "flint-fyi",
 				repo: "flint",
 				role: "Creator & Project Lead",
-				stars: 317,
+				stars: 319,
 			},
 			{
 				description: "Delightful templates for web repositories. 💝",
@@ -70,7 +70,7 @@ export const projectCategories: Record<string, ProjectCategory> = {
 				},
 				owner: "bingo-js",
 				repo: "bingo",
-				stars: 167,
+				stars: 166,
 			},
 		],
 	},
@@ -83,7 +83,7 @@ export const projectCategories: Record<string, ProjectCategory> = {
 				owner: "omnidan",
 				repo: "node-emoji",
 				role: "Junior maintainer",
-				stars: 1344,
+				stars: 1342,
 			},
 			{
 				description: "Blasts emoji like fireworks all up in your HTML page. 🎆",
@@ -144,7 +144,7 @@ export const projectCategories: Record<string, ProjectCategory> = {
 					"Choosing a modern JavaScript UI framework, Pokemon-style.",
 				owner: "JoshuaKGoldberg",
 				repo: "ChooseYourFramework",
-				stars: 70,
+				stars: 69,
 			},
 			{
 				description:
@@ -174,6 +174,15 @@ export const projectCategories: Record<string, ProjectCategory> = {
 				repo: "Budgie",
 				stars: 60,
 			},
+			{
+				description: "A website about Goldberg snarks, a family of graphs. 🕸️",
+				links: {
+					Site: "https://goldbergsnarks.com",
+				},
+				owner: "JoshuaKGoldberg",
+				repo: "goldberg-snarks",
+				stars: 1,
+			},
 		],
 	},
 	Tooling: {
@@ -194,14 +203,14 @@ export const projectCategories: Record<string, ProjectCategory> = {
 				owner: "michaelfaith",
 				repo: "eslint-plugin-package-json",
 				role: "Secondary maintainer",
-				stars: 264,
+				stars: 263,
 			},
 			{
 				description:
 					"Utility functions for working with TypeScript's API. Successor to the wonderful tsutils. 🛠️️",
 				owner: "typescript-eslint",
 				repo: "ts-api-utils",
-				stars: 124,
+				stars: 123,
 			},
 			{
 				description:
@@ -252,7 +261,7 @@ export const projectCategories: Record<string, ProjectCategory> = {
 				name: "OctoGuide",
 				owner: "OctoGuide",
 				repo: "bot",
-				stars: 31,
+				stars: 30,
 			},
 			{
 				description:
@@ -294,7 +303,7 @@ export const projectCategories: Record<string, ProjectCategory> = {
 					"Generates shareable WIFI: link strings for wifi credentials. 📶",
 				owner: "JoshuaKGoldberg",
 				repo: "wifi-share-link",
-				stars: 18,
+				stars: 17,
 			},
 			{
 				description: "Utilities for ESLint rule fixers and suggestions. 🧑‍🔧",
@@ -416,6 +425,13 @@ export const projectCategories: Record<string, ProjectCategory> = {
 			},
 			{
 				description:
+					"Automatically adds twoslash meta to code blocks in Markdown. 🎸",
+				owner: "JoshuaKGoldberg",
+				repo: "remark-add-twoslash",
+				stars: 6,
+			},
+			{
+				description:
 					"Creates a Markdown table summarizing your GitHub sponsors. 💰",
 				owner: "JoshuaKGoldberg",
 				repo: "github-sponsors-to-markdown",
@@ -469,6 +485,13 @@ export const projectCategories: Record<string, ProjectCategory> = {
 				stars: 4,
 			},
 			{
+				description:
+					"Claude Code skill that thoroughly reviews custom lint rules. 🕵️",
+				owner: "JoshuaKGoldberg",
+				repo: "lint-rule-review-skill",
+				stars: 4,
+			},
+			{
 				description: "Fetches any packages associated with an npm username. 📨",
 				owner: "JoshuaKGoldberg",
 				repo: "npm-username-to-packages",
@@ -514,13 +537,6 @@ export const projectCategories: Record<string, ProjectCategory> = {
 					"Parses CLI args with node:util parseArgs and a Standard Schema, with friendly errors and generated help. 🎛️",
 				owner: "JoshuaKGoldberg",
 				repo: "parse-standard-args",
-				stars: 3,
-			},
-			{
-				description:
-					"Claude Code skill that thoroughly reviews custom lint rules. 🕵️",
-				owner: "JoshuaKGoldberg",
-				repo: "lint-rule-review-skill",
 				stars: 3,
 			},
 			{
