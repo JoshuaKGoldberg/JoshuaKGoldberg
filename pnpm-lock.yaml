@@ -250,8 +250,8 @@ importers:
         specifier: 0.2.0
         version: 0.2.0
       github-sponsors-to-markdown:
-        specifier: 0.3.0
-        version: 0.3.0
+        specifier: 0.4.0
+        version: 0.4.0
       husky:
         specifier: 9.1.7
         version: 9.1.7
@@ -2783,9 +2783,9 @@ packages:
   github-slugger@2.0.0:
     resolution: {integrity: sha512-IaOQ9puYtjrkq7Y0Ygl9KDZnrf/aiUJYUpVf89y8kyaxbRG7Y1SrX/jaumrv81vc61+kiMempujsM3Yw7w5qcw==}
 
-  github-sponsors-to-markdown@0.3.0:
-    resolution: {integrity: sha512-HdBxqDoIYkAEfh3+Y++reKxBGyank7FpLslv2ZgGI9kT65H70PnvcjaZGKPqpqmBh4XhyS9j0ByNdoJzgjmeSA==}
-    engines: {node: '>=18'}
+  github-sponsors-to-markdown@0.4.0:
+    resolution: {integrity: sha512-xGERQae80BG+t6FGPMAAjir2AlfOPVv0grm4ToebjF1a6GWpDOcKGlh7J/uXziJxSOqFGvEZCbqHi4lLWlCWYg==}
+    engines: {node: '>=22.22.2'}
     hasBin: true
 
   glob-parent@5.1.2:
@@ -6835,7 +6835,7 @@ snapshots:
 
   github-slugger@2.0.0: {}
 
-  github-sponsors-to-markdown@0.3.0:
+  github-sponsors-to-markdown@0.4.0:
     dependencies:
       '@octokit/graphql': 9.0.6
       get-github-auth-token: 0.2.0
